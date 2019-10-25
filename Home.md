@@ -1,4 +1,3 @@
-![bottomsheetselected](file:///C:/Users/Administrator/Documents/77.png)
 
 Level: Easy
 Content:
